@@ -26,8 +26,8 @@ function App() {
     {
       title: "RA Assist iOS App",
       description:
-        "An iOS app concept designed to help resident advisors manage duty shifts, incident timestamps, resources, resident notes, and staff communication. (Link not currently available)",
-      tech: ["Swift", "iOS", "UX Design", "Mobile Development"],
+        "An in-progress iOS app designed to help Resident Advisors manage duty shifts, incident timestamps, resources, resident notes, and staff communication. The repository is private as this is a two-person project, but it can be shared upon request.",
+      tech: ["Swift", "SwiftUI", "Xcode", "Mobile Development"],
       link: null,
     },
   ];
@@ -123,14 +123,20 @@ function App() {
                     ))}
                   </div>
 
-                  <a
-                    href={project.link}
-                    className="projectLink"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    View Project →
-                  </a>
+                  {project.link ? (
+                    <a
+                      href={project.link}
+                      className="projectLink"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      View Project →
+                    </a>
+                  ) : (
+                    <span className="projectLink">
+                      Private repo available upon request
+                    </span>
+                  )}
                 </div>
               </article>
             ))}
