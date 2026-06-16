@@ -98,7 +98,7 @@ function App() {
           </div>
 
           <div className="profileCard">
-            <img src="/babyPic.jpeg" alt="Dialo Sall" />
+            <img src="/headShot.jpeg" alt="Dialo Sall" />
           </div>
         </div>
       </section>
