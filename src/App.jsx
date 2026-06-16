@@ -10,17 +10,17 @@ function App() {
       link: "https://github.com/DialoSall/3ColorProject",
     },
     {
+      title: "CORE Language Interpreter",
+      description:
+        "A Python interpreter for a custom programming language featuring lexical analysis, recursive-descent parsing, semantic validation, scoped memory, object references, control flow, and runtime error handling.",
+      tech: ["Python", "Interpreters", "Parsing", "Memory Management"],
+      link: "https://github.com/DialoSall/core-language-interpreter",
+    },
+    {
       title: "TCP Chat Application",
       description:
         "A networking project implementing a TCP-based chat app with broadcasting, private messaging, connected user lists, and simulated delay/jitter. (Link not currently available)",
       tech: ["Python", "Sockets", "Networking", "Multithreading"],
-      link: null,
-    },
-    {
-      title: "CORE Language Interpreter",
-      description:
-        "A programming language project involving parsing, parse trees, semantic analysis, scope checking, and error detection. (Link not currently available)",
-      tech: ["Python", "Parsing", "Semantic Analysis", "Compilers"],
       link: null,
     },
     {
