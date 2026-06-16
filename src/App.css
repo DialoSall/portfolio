@@ -1,0 +1,594 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f5f5f7;
+  color: #1d1d1f;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+}
+
+a {
+  color: inherit;
+}
+
+main {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* Navigation */
+
+.nav {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  z-index: 20;
+  backdrop-filter: blur(22px);
+  background: rgba(245, 245, 247, 0.82);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 4vw;
+}
+
+.logo {
+  font-weight: 800;
+  text-decoration: none;
+  color: #1d1d1f;
+}
+
+.navLinks {
+  display: flex;
+  gap: 24px;
+  font-size: 0.95rem;
+}
+
+.navLinks a {
+  text-decoration: none;
+  color: #1d1d1f;
+  font-weight: 500;
+}
+
+/* Hero */
+
+.hero {
+  min-height: 100vh;
+  width: 100%;
+  padding: 120px 4vw 70px;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(0, 113, 227, 0.14), transparent 33%),
+    linear-gradient(180deg, #ffffff 0%, #f5f5f7 100%);
+}
+
+.heroContent {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(340px, 0.75fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.heroTextBlock {
+  width: 100%;
+}
+
+.eyebrow {
+  color: #0071e3;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  color: #050505;
+  font-size: clamp(4.2rem, 9vw, 9rem);
+  margin: 0;
+  letter-spacing: -0.045em;
+  line-height: 0.95;
+  max-width: 1200px;
+}
+
+.heroText {
+  max-width: 820px;
+  margin: 30px 0;
+  color: #424245;
+  font-size: clamp(1.2rem, 2vw, 1.65rem);
+  line-height: 1.5;
+  font-weight: 500;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 18px;
+}
+
+.button {
+  text-decoration: none;
+  border-radius: 999px;
+  padding: 12px 22px;
+  font-weight: 800;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+}
+
+.primary {
+  background: #0071e3;
+  color: white;
+}
+
+.secondary {
+  background: #ffffff;
+  color: #1d1d1f;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.profileCard {
+  width: clamp(300px, 28vw, 460px);
+  height: clamp(300px, 28vw, 460px);
+  justify-self: center;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.14);
+  border: 10px solid #ffffff;
+}
+
+.profileCard img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Shared sections */
+
+.section {
+  width: 100%;
+  padding: 115px 4vw;
+}
+
+.sectionInner {
+  width: 100%;
+}
+
+.section h2,
+.splitSection h2,
+.skillsSection h2 {
+  color: #050505;
+  font-size: clamp(3rem, 6.8vw, 6.5rem);
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+  margin: 0 0 42px;
+}
+
+/* Projects */
+
+.projectGrid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.projectCard {
+  min-height: 410px;
+  background: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 38px;
+  padding: 38px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.projectCard h3 {
+  color: #050505;
+  font-size: clamp(2rem, 3vw, 3rem);
+  margin: 0 0 16px;
+  letter-spacing: -0.05em;
+}
+
+.projectCard p {
+  color: #424245;
+  line-height: 1.6;
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 500;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 30px 0;
+}
+
+.tags span {
+  background: #f5f5f7;
+  color: #1d1d1f;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 999px;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.projectLink {
+  color: #0071e3;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+/* About */
+
+.splitSection {
+  width: 100%;
+  padding: 115px 4vw;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 34px;
+  align-items: stretch;
+  background: #ffffff;
+}
+
+.splitText p {
+  max-width: 900px;
+  color: #424245;
+  font-size: 1.24rem;
+  line-height: 1.7;
+  font-weight: 500;
+}
+
+.aboutPanel {
+  background: #f5f5f7;
+  border-radius: 38px;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.aboutPanel h3 {
+  color: #050505;
+  font-size: 2.2rem;
+  letter-spacing: -0.05em;
+  margin-top: 0;
+}
+
+.aboutPanel ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #424245;
+  line-height: 1.9;
+  font-size: 1.08rem;
+  font-weight: 500;
+}
+
+/* Skills */
+
+.skillsSection {
+  width: 100%;
+  padding: 115px 4vw;
+  background: #f5f5f7;
+}
+
+.skillsInner {
+  width: 100%;
+}
+
+.skillsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.skillCard {
+  background: #ffffff;
+  border-radius: 34px;
+  padding: 34px;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.08);
+}
+
+.skillCard h3 {
+  color: #050505;
+  font-size: 1.7rem;
+  margin: 0 0 12px;
+  letter-spacing: -0.04em;
+}
+
+.skillCard p {
+  color: #424245;
+  line-height: 1.6;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Boxing */
+
+.boxingSection {
+  width: 100%;
+  padding: 90px 4vw;
+  background: #f5f5f7;
+}
+
+.boxingContent {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.boxingHero {
+  width: 100%;
+  aspect-ratio: 1070 / 724;
+  max-height: 560px;
+  border-radius: 38px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.12);
+  background: #000;
+}
+
+.boxingHeroImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+}
+
+.boxingHero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.58),
+      rgba(0, 0, 0, 0.18) 42%,
+      rgba(0, 0, 0, 0.28)
+    ),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.08));
+}
+
+.centeredOverlay {
+  position: absolute;
+  top: 9%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  width: min(820px, 88%);
+  text-align: center;
+  color: white;
+}
+
+.lightEyebrow {
+  color: white;
+}
+
+.centeredOverlay h2 {
+  color: #ffffff;
+  font-size: clamp(2.6rem, 5vw, 5rem);
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+  margin: 0 0 16px;
+}
+
+.centeredOverlay p {
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 1.08rem;
+  line-height: 1.55;
+  font-weight: 500;
+  margin: 0 auto;
+  max-width: 700px;
+}
+
+.boxingPair {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 24px;
+  align-items: start;
+}
+
+.boxingSmallCard {
+  background: #ffffff;
+  border-radius: 34px;
+  overflow: hidden;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.08);
+  height: fit-content;
+}
+
+.boxingImageWrap {
+  width: 100%;
+  overflow: hidden;
+}
+
+.darkCardImage {
+  height: 300px;
+  background: #111;
+}
+
+.boxingPrepImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 58% 45%;
+  display: block;
+}
+
+.lightCardImage {
+  height: 480px;
+  background: #f1f1f3;
+}
+
+.boxingRingImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+
+.boxingCardText {
+  padding: 26px 28px 28px;
+}
+
+.boxingCardText h3 {
+  color: #050505;
+  font-size: 1.8rem;
+  letter-spacing: -0.05em;
+  margin: 0 0 10px;
+}
+
+.boxingCardText p {
+  color: #424245;
+  line-height: 1.6;
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Contact */
+
+.contactSection {
+  width: 100%;
+  padding: 120px 4vw;
+  background: #ffffff;
+}
+
+.contactInner {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  background: #f5f5f7;
+  border-radius: 42px;
+  padding: 72px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.08);
+}
+
+.contactInner h2 {
+  color: #050505;
+  font-size: clamp(3rem, 6.8vw, 6.5rem);
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+  margin: 0 0 28px;
+}
+
+.contactInner p {
+  max-width: 820px;
+  color: #424245;
+  font-size: 1.24rem;
+  line-height: 1.7;
+  font-weight: 500;
+}
+
+/* Mobile */
+
+@media (max-width: 950px) {
+  .nav {
+    position: static;
+  }
+
+  .navLinks {
+    display: none;
+  }
+
+  .hero {
+    padding-top: 72px;
+  }
+
+  .heroContent,
+  .splitSection {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.5rem, 14vw, 6rem);
+  }
+
+  .profileCard {
+    width: min(78vw, 380px);
+    height: min(78vw, 380px);
+  }
+
+  .projectGrid,
+  .skillsGrid,
+  .boxingPair {
+    grid-template-columns: 1fr;
+  }
+
+  .section,
+  .splitSection,
+  .skillsSection {
+    padding: 80px 4vw;
+  }
+
+  .boxingSection {
+    padding: 70px 4vw;
+  }
+
+  .boxingHero {
+    aspect-ratio: 1070 / 724;
+    max-height: none;
+    border-radius: 30px;
+  }
+
+  .centeredOverlay {
+    top: 8%;
+    width: 90%;
+  }
+
+  .centeredOverlay h2 {
+    font-size: clamp(2.2rem, 10vw, 4.2rem);
+  }
+
+  .centeredOverlay p {
+    font-size: 0.98rem;
+  }
+
+  .darkCardImage {
+    height: 280px;
+  }
+
+  .lightCardImage {
+    height: 460px;
+  }
+
+  .contactSection {
+    padding: 70px 4vw;
+  }
+
+  .contactInner {
+    padding: 40px 28px;
+    border-radius: 30px;
+  }
+
+  .buttonGroup {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .button {
+    text-align: center;
+  }
+}
