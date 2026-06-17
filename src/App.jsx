@@ -17,11 +17,11 @@ function App() {
       link: "https://github.com/DialoSall/core-language-interpreter",
     },
     {
-      title: "TCP Chat Application",
+      title: "3Color-Simulator",
       description:
-        "A networking project implementing a TCP-based chat app with broadcasting, private messaging, connected user lists, and simulated delay/jitter. (Link not currently available)",
-      tech: ["Python", "Sockets", "Networking", "Multithreading"],
-      link: null,
+        "An interactive graph-coloring game featuring progressive puzzle levels, persistent level unlocking, real-time conflict detection, and customizable random graphs with force-directed layouts.",
+      tech: ["React", "JavaScript", "Graph Theory", "SVG", "Vercel"],
+      link: "https://3color.vercel.app/",
     },
     {
       title: "RA Assist iOS App",
